@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:layout_marginHorizontal="16dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:minHeight="72dp"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvJudul"
+        style="@style/Widget.WargaHubP05.Text"
+        android:importantForAccessibility="no"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvInfo"
+        style="@style/Widget.WargaHubP05.Text"
+        android:importantForAccessibility="no" />
+</LinearLayout>
